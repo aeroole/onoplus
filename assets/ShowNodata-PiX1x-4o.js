@@ -1,0 +1,1 @@
+import{d as s,u as n,k as c,c as r,o as p,e as u,t as _,f as d,_ as l}from"./index-CF9x8vxj.js";const f={class:"box-nodata"},m=s({__name:"ShowNodata",props:{text:{default:""}},setup(t){const{t:a}=n(),o=t,e=c(()=>o.text);return(i,x)=>(p(),r("div",f,[u("p",null,_(e.value?e.value:d(a)("noData")),1)]))}}),v=l(m,[["__scopeId","data-v-bc1e799f"]]);export{v as S};
